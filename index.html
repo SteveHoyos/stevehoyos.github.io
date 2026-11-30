@@ -18,6 +18,26 @@
 			}
 		</style>
 	</head>
+
+
+	
+	<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>LaTeX with MathJax</title>
+  <script id="MathJax-script" async src="https://jsdelivr.net"></script>
+</head>
+<body>
+  <p>Inline math example: \( E = mc^2 \)</p>
+  
+  <p>Display math example:</p>
+  $$ \int_{-\infty}^{\infty} e^{-x^2} \, dx = \sqrt{\pi} $$
+</body>
+</html>
+
+
+	
 	<body class="is-preload">
 
 		<!-- Wrapper -->
@@ -59,13 +79,17 @@
 						<!-- Research -->
 							<article id="research">
 								<h2 class="major">Research</h2>
-								<!span class="image main"><!img src="images/pic02.jpg" alt="" /><!/span>
+								<span class="image main"><img src="images/pic02.jpg" alt="" /></span>
 								<p>As a undergraduate student I have participated in multiple research groups and projects at my home institution in both the Physics and Engineering Physics Department and the Mathematical Sciences Department.</p>
-								<h3>Lidar Atmospheric Studies and Enviromental Research</h3>
+								<h3>Independent Research Project: Pythia8 Validation for Inclusive NC e+p DIS</h3>
+								<p>Pythia8 is an event generator used to simulate high energy particle collisions, which allows us to understand and study different particle scattering processes at multiple kinematic ranges. The motivation of this project starts at the Electron-Ion Collider detector (ePIC) to be build at Brookhaven National Laboratory; before building this expensive detector we should test the performance of the model. To do this, we can use event generators, such as Pythia8, and input the simulation results into a virtual model of the detector to test it. Therefore, to obtain the best performance possible of the detector we first need to understand the For this project we intended to validate the computational program for Inclusive Neutral Charge (NC) e+p Deep Inelastic Scattering (DIS) (since this will be the first measurements that ePIC will make).</p>
+								<p>We compared the simulated reduced cross-section, \( \tilde{\sigma}_r \), dependance to the inelasticity, \(y\), across a range of fixed virtuality, \(Q^2\), values to experimental measurements at HERA. We used \(\sqrt(s) = 318\) GeV, proton beam energy of \(27.6\) GeV and an electron beam energy of \(920\) GeV as the experimental configurations. Then, we applied the same kinematic cuts that were applied in the experiement $$5 \leq Q^2 \leq 110$$ and $$0.13 \leq y$$</p>
+								<h3>Lidar Atmospheric Studies and Enviromental Research at CCSU</h3>
 								<p>Aerosols in the atmosphere are a huge concern in our days due to their effects on human health, climate change and enviroment. Therefore, it is necessary to measure and keep statistics on the dynamics and amount of these aerosol particles across the whole vertical column of the atmosphere. To do this many techniques have been developed such as the use of metheorological ballons or traditional backscatter LIDAR systems. These methods are not only expensive but also inneficient since they either can't make measurements across the whole vertical column at the same time or have limitations on the lower altitudes. Our group takes advantage of the novel CLiDAR system to approximate the amount of aerosols present across the atmosphere.</p>
 								<p>The CLiDAR system uses a Charged Coupled Device (CCD) Camera and a 532nm laser shoot to the sky to measure the attenuation of light in the atmosphere due to aerosols (extinction). I worked specifically on the sensitivity of the extinction to aerosol phase functions on the CLiDAR system. I also reproduced NASA's Aerosol Optical Depth (AOD) interpolation techniques using python for more precise comparison of our analysis to relieble sources.</p>
-								<h3>Mathematical Modeling of Dynamic Physical Systems (Winter Project)</h3>
+								<h3>Mathematical Modeling of Dynamic Physical Systems (Winter Project) at CCSU</h3>
 								<p>We explored the sensitivity of thermodynamical systems to intrinsic physical properties for different liquids and the mixture of them. We used Ordinary Differential Equations (ODEs) to model the dynamics of two thermodynamical system composed of two liquids with different volumetric density and their mixture. We derived expressions of the effective waiting time for the mixture of the liquids and performed an optimization analysis for the previously mentioned. </p>
+								<h3>Electrochemical Characterization of Materials for Supercapacitor Applications at CCSU</h3>
 								<p></p>
 								<p>If you are interested in more detailed exposure to my research check my <a href="#work"> work</a></p>
 							</article>
